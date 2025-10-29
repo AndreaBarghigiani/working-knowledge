@@ -1,0 +1,1 @@
+Helpful [note from Jeff Su](https://www.notion.so/Public-ChatGPT-for-Job-Search-91b5aaee37d74b41a05f1863e17b0e07) on how to leverage ChatGPT for the entire job seek process.

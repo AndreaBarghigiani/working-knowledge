@@ -25,7 +25,7 @@ class Point
 end
 ```
 Here we've created `my_new` class method that:
-1. allocate a new empty object of the class
+1. allocate a new empty object of the clasds
 2. run specialized initialization
 3. return the instance
 

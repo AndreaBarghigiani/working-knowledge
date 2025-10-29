@@ -1,0 +1,73 @@
+- [ ] [Fix ecommerce](https://app.clickup.com/t/9006042609/SFAD-8818)
+- [ ] [carosello loghi](https://app.clickup.com/t/9006042609/SFAD-8822)
+- [ ] [shadow Ancora dubbi](https://app.clickup.com/t/9006042609/SFAD-8823)
+- [ ] [icona Hero](https://app.clickup.com/t/9006042609/SFAD-8827)
+- [ ] [review prefooter](https://app.clickup.com/t/9006042609/SFAD-8850)
+
+# Fix Ecommerce
+- slider `min-w-full`
+- togliere `margin-bottom` e assicurarsi che l'immagine si possa appoggiare alla base del rettangolo bianco
+- aumentare il margine tra titolo e immagine a `mt-12`
+- impostare lo sfondo del rettangolone a bianco 70%
+
+# Random
+- controllare stepper su Safari
+- controllare blur sotto +40 aziende in home
+- navigazione header in bianco e non blur
+- impostare border radius di bottone close modale a `rounded-md`
+- link esterno certificata con `target=_blank`
+- portare il border radius del gradiente in certificata a 20px
+
+# Implement SEO
+- [x] Case Study
+	- [x] Add Strapi SEO component
+	- [x] Add SEO to Strapi query
+	- [x] Add SEO metadata to page
+- [x] Index Case Study
+	- [x] Add Strapi SEO component
+	- [x] Add SEO to Strapi query
+	- [x] Add SEO metadata to page
+- [ ] Piattaforma
+	- [ ] Add Strapi SEO component
+	- [ ] Add SEO to Strapi query
+	- [ ] Add SEO metadata to page
+- [x] Settoriali
+	- [ ] Add Strapi SEO component
+	- [ ] Add SEO to Strapi query
+	- [ ] Add SEO metadata to page
+- [x] Regioni
+	- [ ] Add Strapi SEO component
+	- [ ] Add SEO to Strapi query
+	- [ ] Add SEO metadata to page
+- [ ] Categorie
+	- [ ] Add Strapi SEO component
+	- [ ] Add SEO to Strapi query
+	- [ ] Add SEO metadata to page
+- [x] Soluzioni
+	- [ ] Add Strapi SEO component
+	- [ ] Add SEO to Strapi query
+	- [ ] Add SEO metadata to page
+- [x] About
+	- [x] Add Strapi SEO component
+	- [x] Add SEO to Strapi query
+	- [x] Add SEO metadata to page
+- [x] Certificata
+	- [x] Add Strapi SEO component
+	- [x] Add SEO to Strapi query
+	- [x] Add SEO metadata to page
+- [x] Contact
+	- [x] Add Strapi SEO component
+	- [x] Add SEO to Strapi query
+	- [x] Add SEO metadata to page
+- [x] Homepage
+	- [ ] Add Strapi SEO component
+	- [ ] Add SEO to Strapi query
+	- [ ] Add SEO metadata to page
+- [x] Pricing
+	- [x] Add Strapi SEO component
+	- [x] Add SEO to Strapi query
+	- [x] Add SEO metadata to page
+- [x] Request Demo
+	- [x] Add Strapi SEO component
+	- [x] Add SEO to Strapi query
+	- [x] Add SEO metadata to page

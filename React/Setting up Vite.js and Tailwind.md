@@ -55,6 +55,25 @@ Another thing that I generally do is to setup some classes for the `<body>` elem
 
 > **Optional:** You can install the [Twin.macro](https://github.com/ben-rogerson/twin.macro) package to leverage the power of styled-components with TailwindCSS
 
+## Don't forget common settings
+This is your new `index.html`:
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + React</title>
+  </head>
+  <body class="container mx-auto">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+```
+
+
 ## Axios and React Query
 It's time to use the best tools for the job when talking about REST API calls. Type the following in the terminal:
 ```sh
@@ -68,3 +87,4 @@ Nowadays, having an application without a database is useless, and remember that
 npm i @supabase/supabase-js
 ```
 After you've done this create a `scr/api/supabase.js` file and start to create the API calls to make use of this powerful tool.
+### Set up Supabase

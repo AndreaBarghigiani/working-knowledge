@@ -1,0 +1,3 @@
+- [ ] [Bilocale](https://www.subito.it/appartamenti/bilocale-per-coppie-gia-disponibile-trapani-605497108.htm) in [Piano Santa Maria](https://maps.app.goo.gl/U1HahFQTZrApifxx9) (330€/mese)
+- [ ] [Bilocale](https://www.idealista.it/immobile/32322279/) in Via Madonna del Riposo (330€/mese)
+- [ ] [Bilocale](https://www.immobiliare.it/annunci/117034031/) in [Via Giacomo Fazio](https://maps.app.goo.gl/9XxrNDLqZt5CHbgh8) (300€/mese Agenzia del Corso)

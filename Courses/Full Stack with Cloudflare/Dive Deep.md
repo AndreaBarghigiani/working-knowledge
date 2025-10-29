@@ -1,0 +1,2 @@
+- [ ] Fully grasp the reason we build a separate `data-ops` package
+- [ ] Understand why Cloudflare is suggesting their `wrangler` CLI tool instead of `@cloudflare/worker-types` to generate the types for the project

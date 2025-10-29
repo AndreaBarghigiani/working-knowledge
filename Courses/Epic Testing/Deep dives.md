@@ -1,0 +1,3 @@
+- [ ] fully understand what `globalThis` is
+- [ ] better know the `process` , generally used to access secrets in an environment with `process.env`
+- [ ] reduce number of promises with `.then()` 

@@ -117,7 +117,7 @@ In this code there is a problem though...
 
 The thing that I was missing was that you **need to listen for changes in the login status of the user** with `auth.onAuthStateChange` because if not it get hard for your application to know when the user is signed in. During my tests I did solve it with a [[setTimeout]] but you can't rely on that 😂
 
-So since I am using React all I have to do was to fire an [[React.useEffect()|useEffect]] and update the state of the component when `auth.onAuthStateChange` was fired.
+So since I am using React all I have to do was to fire an [[useEffect()|useEffect]] and update the state of the component when `auth.onAuthStateChange` was fired.
 
 ```js
 // Check if we have a user logged in

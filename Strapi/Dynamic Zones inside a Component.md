@@ -1,0 +1,1 @@
+Place yourself inside `src/components` folder and find the component you want to add a dynamic zone in. Open the `.json` file, in my case 

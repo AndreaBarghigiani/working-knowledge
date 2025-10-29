@@ -1,0 +1,4 @@
+- [ ] [Headlines on Pricing Table](https://app.clickup.com/t/9006042609/SFAD-8915)
+- [x] [Reviews](https://app.clickup.com/t/9006042609/SFAD-8850)
+- [x] [Lottie in Stepper](https://app.clickup.com/t/9006042609/SFAD-8932)
+- [ ] [Restructure MediaText mobile order](https://app.clickup.com/t/9006042609/SFAD-8947)

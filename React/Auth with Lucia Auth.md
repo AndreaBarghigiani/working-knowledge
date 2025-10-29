@@ -1,0 +1,3 @@
+- chiave pubblica
+- certificato 
+- certificato root

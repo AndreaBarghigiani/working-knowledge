@@ -36,4 +36,21 @@ Thanks to the `react-redux` library we are able to leverage the Context API of R
 Now you have your store connected to the entire application but in order to move on you have to create a **slice**.
 
 ## What's a Slice?
-I `slice` is just a part of your store that has a reason to exist, in order to better handle all the actions involved in the update and modifications of your `store` you generally create a new slice.
+A `slice` is just a part of your store that has a reason to exist, in order to better handle all the actions involved in the update and modifications of your `store` you generally create a new slice.
+
+The slice is what keeps everything happening in the application without the need to query the database, if you need to get some information from the database, you can leverage the RTK Query module.
+
+The first thing to do when you want to create a slice is to `import` the `createSlice` function from the toolkit. Next, you want to create that slice giving it a `name`, an `initialState`, and some `reducers`:
+```js
+import { createSlice } from "@reduxjs/toolkit";
+
+const userSlice = createSlice({
+  name: "user",
+  initialState: null,
+  reducers: {
+	  addUser: () => {},
+	  removeUser: () => {},
+  },
+});
+```
+As you can see, inside the `reducers` we define some functions that basically represent the actions we want to execute inside our slice.
