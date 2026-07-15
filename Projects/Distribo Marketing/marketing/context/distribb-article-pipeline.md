@@ -60,6 +60,7 @@ The API can also be used directly with `curl` and `jq`; local installation is op
 - Use Distribb content-calendar items as draft tracking only; do not treat Distribb as the public publishing destination.
 - Do not frame Distribo as generic content automation.
 - Keep the CTA as: join the private beta.
+- Use sentence case for article titles and headings; capitalize proper nouns normally.
 - Treat every article as a reviewed source asset before deriving social content.
 
 ## Storage Model

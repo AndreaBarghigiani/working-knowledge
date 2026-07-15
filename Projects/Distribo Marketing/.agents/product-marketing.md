@@ -133,6 +133,8 @@ This is the base context for Distribo marketing work. Use it before generating p
 
 **Style:** Problem-first, operational, specific, and skeptical of generic marketing automation claims.
 
+**Title and heading casing:** Use sentence case for public article titles, page titles, section headings, and social copy. Capitalize the first word and proper nouns only. Write `How to turn a launch into a distribution experiment`, not `How to Turn a Launch Into a Distribution Experiment`.
+
 **Personality:** Clear, useful, grounded, strategic, review-oriented.
 
 ## Proof Points
