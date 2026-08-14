@@ -1,0 +1,3 @@
+## On Mac, the relevant cleanup
+
+Google’s Mac guidance says to remove any management profiles, suspicious apps, and then clear Chrome defaults and policy files such as `/Library/Preferences/com.google.Chrome.plist`, `/Library/Managed Preferences/com.google.Chrome.plist`, and `~/Library/Application Support/Google/Chrome Cloud Enrollment/*` if they exist. If those files are recreated after reinstall, the source is still active somewhere in the account or device enrollment.[](https://support.google.com/chrome/a/answer/9844476?hl=en)

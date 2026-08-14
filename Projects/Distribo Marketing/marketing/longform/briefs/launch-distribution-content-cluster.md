@@ -29,12 +29,15 @@ Use this as a pickup point for the next long-form draft. The current cluster the
 
 3. How to Turn a Launch Into a Distribution Experiment
    - Role: most Distribo-native practical guide.
+   - Status: published 2026-07-15.
+   - URL: https://getdistribo.com/blog/how-to-turn-a-launch-into-a-distribution-experiment/
    - Reader: founders preparing a launch who want a concrete campaign plan.
    - Argument: launch should test audience, message, channel, asset, and next step.
    - Distribo fit: directly map to campaign hypothesis, assets, schedule, review checkpoints, and agent-ready package.
 
 4. What Founders Actually Need After Product Hunt
    - Role: high-intent follow-up angle.
+   - Status: selected as next planning candidate.
    - Reader: founders planning or recovering from a Product Hunt launch.
    - Argument: Product Hunt is a visibility spike, not the whole distribution system.
    - Distribo fit: capture, qualify, follow up, review, and convert attention into the next campaign.
@@ -64,6 +67,18 @@ Use this as a pickup point for the next long-form draft. The current cluster the
 - Angle: founders without an audience need a different launch plan: borrowed audiences, niche communities, directories, direct conversations, and proof-building.
 - Useful contrast: "build an audience first" advice versus practical campaign choices.
 - CTA intensity: medium.
+
+### How to build a waitlist you can actually follow up with
+
+- Angle: a waitlist is useful only when it preserves context, creates a timely next step, and matches the founder's capacity.
+- Useful contrast: collecting signups as a vanity metric versus building a qualified conversation queue.
+- CTA intensity: medium.
+
+### The seven-day post-launch review
+
+- Angle: a lightweight day-by-day review that turns launch comments, signups, conversations, and behavior into one next decision.
+- Useful contrast: reporting the launch result versus deciding what to keep, change, narrow, or stop.
+- CTA intensity: low to medium.
 
 ## Positioning notes
 
